@@ -72,7 +72,7 @@ main()
 !pip install --upgrade openai
 
 from openai import OpenAI
-client = OpenAI(api_key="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")
+client = OpenAI(api_key="sk-proj-''
 
 def generate_song(character_name, theme):
     prompt = f"""
